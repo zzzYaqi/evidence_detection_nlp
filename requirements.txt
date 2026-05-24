@@ -1,0 +1,14 @@
+# Traditional-ML notebook
+pandas
+numpy
+scikit-learn
+gensim
+nltk
+
+# Deep-learning notebook
+tensorflow
+keras
+
+# Model-card notebooks
+huggingface_hub
+Jinja2

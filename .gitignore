@@ -1,0 +1,33 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model artefacts (kept out of the repo — see README for links)
+*.pkl
+*.h5
+*.keras
+*.pt
+*.ckpt
+
+# Data files (not redistributable — see README)
+train.csv
+dev.csv
+test.csv
+glove.6B*.txt
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
